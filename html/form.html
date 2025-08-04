@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roup{IN}nha</title>
+    <link rel="stylesheet" href="../styles/form.css">
+</head>
+<body>
+    <header>
+        <img width="110" height="99" src="../assets/shirt_svgrepo.com.png"/>
+    
+        <h1>Roup{IN}nha</h1>
+
+        <div class="admin-container">
+            <img src="../assets/user-admin_svgrepo.com.png"/>
+            <p>Modo administrador</p>
+        </div>
+    </header>
+
+    <main>
+        <h1 id="main-title">Adicionar nova peça ao estoque</h1>
+
+        <form id="main-form">
+            <section class="form-row">
+                
+                <div class="input-col">
+                    <h4>Nome da peça</h4>
+                    <input type="text" name="name" id="name" required>
+                </div>
+                
+                <div class="input-col">
+                    <h4>Preço</h4>
+                    <input type="text" name="price" id="price" required>
+                </div>
+
+            </section>
+            <section class="form-row">
+                
+                <div class="input-col">
+                    <h4>Image</h4>
+                    <input type="url" name="image-url" id="image-url" required>
+                </div>
+                
+                <div class="input-col">
+                    <h4>Categorias</h4>
+                    <input type="text" name="category" id="category" required>
+                </div>
+
+            </section>
+            <section class="form-row">
+                
+                <div class="input-col">
+                    <h4>Descrição</h4>
+                    <input type="text" name="description" id="description" required>
+                </div>
+                
+                <div class="input-col">
+                    <h4>Avaliação</h4>
+                    <input type="text" name="review" id="review" required>
+                </div>
+
+            </section>
+
+            <section class="form-row">
+                
+                <div class="checkbox-input">
+                    <h4>No estoque?</h4>
+                    <input type="checkbox" name="stock" id="stock">
+                </div>
+
+            </section>
+
+            <button class="submit-btn" id="submit-btn">
+                Criar peça
+            </button>
+        </form>
+    </main>
+
+    <footer>
+        <section class="info-container">
+            <h4>Endereço</h4>
+            <p>Av. Milton Tavares de Souza, <br> s/n - Sala 115 B - Boa Viagem, <br> Niterói - RJ, <br> CEP: 24210-315 </p>
+        </section>
+
+        <section class="info-container">
+            <h4>Fale conosco</h4>
+            <p>contato@injunior.com.br</p>
+            <div class="social-container">
+                <img src="../assets/redes_sociais.png" />
+            </div>
+        </section>
+
+    </footer>
+
+    <section class="footer-end">
+            © Copyright 2025. IN Junior. Todos os direitos reservados. Niterói, Brasil.
+    </section>
+    
+    <script src="../scripts/form.js" />
+</body>
+</html>
